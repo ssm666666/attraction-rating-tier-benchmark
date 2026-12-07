@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.14
+scikit-learn>=1.6
+jieba==0.42.1
+# only for run_encoder.py
+torch>=2.8
+transformers>=4.57
